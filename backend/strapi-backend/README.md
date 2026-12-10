@@ -40,6 +40,20 @@ Strapi gives you many possible deployment options for your project including [St
 yarn strapi deploy
 ```
 
+### Railway
+
+Deploy this directory as a Railway service with the root directory set to
+`/backend/strapi-backend`, build command `npm run build`, and start command
+`npm run start`. Keep the default SQLite database and attach Railway volumes
+to `/app/.tmp` (database) and `/app/public/uploads` (uploaded media). This
+single-instance setup preserves its data across deployments.
+
+- Set `APP_KEYS`, `API_TOKEN_SALT`, `ADMIN_JWT_SECRET`, `TRANSFER_TOKEN_SALT`,
+  `JWT_SECRET`, and `ENCRYPTION_KEY` to unique random values
+- `FRONTEND_URL` to the deployed Netlify site origin
+
+Do not use the example secrets from `.env.example` in production.
+
 ## 📚 Learn more
 
 - [Resource center](https://strapi.io/resource-center) - Strapi resource center.

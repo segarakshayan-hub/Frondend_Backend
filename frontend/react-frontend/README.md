@@ -15,6 +15,10 @@ enable **Article → find**, then save. Make sure the articles are published.
 The example seed script also grants this permission when it imports its example
 data.
 
+For Netlify, deploy the repository root; the root `netlify.toml` configures the
+frontend subdirectory automatically. Set `VITE_STRAPI_URL` in Netlify to the
+public Railway backend URL (without a trailing slash).
+
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:

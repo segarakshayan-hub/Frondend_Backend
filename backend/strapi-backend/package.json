@@ -1,0 +1,49 @@
+{
+  "name": "strapi-backend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A Strapi application",
+  "scripts": {
+    "build": "strapi build",
+    "console": "strapi console",
+    "deploy": "strapi deploy",
+    "dev": "strapi develop",
+    "develop": "strapi develop",
+    "seed:example": "node ./scripts/seed.js",
+    "start": "strapi start",
+    "strapi": "strapi",
+    "upgrade": "npx @strapi/upgrade latest",
+    "upgrade:dry": "npx @strapi/upgrade latest --dry"
+  },
+  "dependencies": {
+    "@strapi/database": "5.65.0",
+    "@strapi/plugin-cloud": "5.65.0",
+    "@strapi/plugin-users-permissions": "5.65.0",
+    "@strapi/strapi": "5.65.0",
+    "better-sqlite3": "12.11.1",
+    "fs-extra": "^10.0.0",
+    "mime-types": "^2.1.27",
+    "mysql2": "^3.26.1",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "react-router-dom": "^6.30.3",
+    "styled-components": "^6.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "typescript": "^5"
+  },
+  "engines": {
+    "node": ">=22.0.0 <=26.x.x",
+    "npm": ">=6.0.0"
+  },
+  "strapi": {
+    "uuid": "9e9a7bbd-3702-4ea6-8dac-f8a9fcb9bb75",
+    "installId": "a0f64bbe2710096f410a955a2d24403ace6460eb1063a39382f7b8532114c055"
+  },
+  "allowScripts": {
+    "better-sqlite3@12.11.1": true
+  }
+}

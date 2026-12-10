@@ -1,0 +1,30 @@
+{
+  "kind": "singleType",
+  "collectionName": "set_your_plans",
+  "info": {
+    "singularName": "set-your-plan",
+    "pluralName": "set-your-plans",
+    "displayName": "How it work"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "setyourplan": {
+      "type": "string"
+    },
+    "discription": {
+      "type": "text"
+    },
+    "FindYourCourse": {
+      "type": "string"
+    },
+    "BookYourSeat": {
+      "type": "string"
+    },
+    "GetCertified": {
+      "type": "string"
+    }
+  }
+}

@@ -50,7 +50,9 @@ single-instance setup preserves its data across deployments.
 
 - Set `APP_KEYS`, `API_TOKEN_SALT`, `ADMIN_JWT_SECRET`, `TRANSFER_TOKEN_SALT`,
   `JWT_SECRET`, and `ENCRYPTION_KEY` to unique random values
-- `FRONTEND_URL` to the deployed Netlify site origin
+- `FRONTEND_URL` to the deployed frontend origin, such as
+  `https://edulearn-pink.vercel.app`. Use comma-separated origins if you also
+  need to allow another frontend, such as the Netlify deployment.
 
 Do not use the example secrets from `.env.example` in production.
 

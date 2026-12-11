@@ -19,6 +19,12 @@ For Netlify, deploy the repository root; the root `netlify.toml` configures the
 frontend subdirectory automatically. Set `VITE_STRAPI_URL` in Netlify to the
 public Railway backend URL (without a trailing slash).
 
+For Vercel, import the repository and set the project **Root Directory** to
+`frontend/react-frontend`. Vercel will detect Vite and use the existing build
+script. Set `VITE_STRAPI_URL` in the Vercel project’s environment variables to
+the public Strapi backend URL (without a trailing slash), then redeploy. The
+included `vercel.json` keeps client-side routes working on direct visits.
+
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:
